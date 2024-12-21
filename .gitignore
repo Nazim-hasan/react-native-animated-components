@@ -75,3 +75,4 @@ IDEWorkspaceChecks.plist
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+config.bat
